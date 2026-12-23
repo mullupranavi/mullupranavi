@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="./cozy-study-original.gif" width="100%" alt="Cozy animated study workspace"/>
+ <p align="center">
+  <img src="./Cozy%20Study%20Animation%20Grid.gif" width="100%" alt="Animated cozy study workspace"/>
 </p>
 
 <h1 align="center">Hey, I'm Pranavi Mullu! ♡</h1>
