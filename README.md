@@ -1,18 +1,112 @@
-# 💫 About Me:
-Hey, I'm Pranavi 𐙚.<br>Computer Science student | Developer | Open-source enthusiast.<br>01 / WHAT I DO<br>~ Development                                                ~ Exploration<br>    Building practical applications                       AI, ML and problem solving<br>02 / SELECTED WORK<br>    01 — CIVIC TECHNOLOGY<br>    CivicConnect<br>    A public-service reporting and tracking platform.<br><br>    02 — SECURITY<br>    CipherVision<br>    Comparative image encryption using AES-GCM and ChaCha20-Poly1305.
+<!-- ✨ PRANAVI'S COZY DEVELOPER WORLD ✨ -->
 
+<h1 align="center">Hey, I'm Pranavi Mullu! ♡</h1>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/pranavi-mullu/)  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mullupranavi@gmail.com) 
+<h3 align="center">Building ideas, one brick at a time. 🧱</h3>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=mullupranavi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=mullupranavi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mullupranavi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  Computer Science Student • Developer • Open-Source Enthusiast
+</p>
+
+<p align="center">
+  <img src="assets/cozy-banner.png" width="100%" alt="Cozy anime developer workspace with subtle LEGO details"/>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=mullupranavi&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🌷 About Me
+
+Hello! I'm Pranavi, a Computer Science student who enjoys turning ideas into real-world solutions.
+
+- 💻 Exploring software development.
+- 🤖 Interested in AI and Machine Learning.
+- 🧩 Practicing Data Structures and Algorithms.
+- 🌱 Learning new technologies and contributing to open source.
+- ✨ Building, experimenting and growing every day.
+
+---
+
+## 🛠️ My Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,react,nodejs,mysql,mongodb,firebase,git,github,vscode&theme=light" />
+</p>
+
+---
+
+## 🏗️ Things I've Built
+
+<table>
+<tr>
+<td width="33%" align="center">
+
+### 🏛️ CivicConnect
+
+A public-service platform for citizens to report grievances and track resolutions.
+
+**React · Node.js · MySQL**
+
+<a href="YOUR_CIVICCONNECT_REPO">View Project ↗</a>
+
+</td>
+<td width="33%" align="center">
+
+### 🔐 CipherVision
+
+An image encryption comparison platform exploring AES-GCM and ChaCha20-Poly1305.
+
+**Python · FastAPI · React**
+
+<a href="YOUR_CIPHERVISION_REPO">View Project ↗</a>
+
+</td>
+<td width="33%" align="center">
+
+### 🤖 Orchestrate AI Agent
+
+An AI agent project focused on planning, tools and task orchestration.
+
+**Python**
+
+<a href="https://github.com/mullupranavi/orchestrate-ai-agent">View Project ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📊 My GitHub Playground
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mullupranavi&show_icons=true&hide_border=true&bg_color=FFF4F2&title_color=B87583&icon_color=D99BA9&text_color=66515A" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mullupranavi&layout=compact&hide_border=true&bg_color=FFF4F2&title_color=B87583&text_color=66515A" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mullupranavi&theme=default&hide_border=true&background=FFF4F2&ring=D99BA9&fire=B87583&currStreakLabel=B87583" width="65%" />
+</p>
+
+---
+
+## 🌸 Let's Connect
+
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-B87583?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-D99BA9?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/mullupranavi">
+    <img src="https://img.shields.io/badge/GitHub-66515A?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>☕ Code a little. Dream a little. Build something wonderful.</i>
+</p>
+
+<p align="center">
+  <b>Thanks for visiting my little corner of GitHub! ♡</b>
+</p>
