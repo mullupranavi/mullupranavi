@@ -1,12 +1,14 @@
-\<!-- Animated Banner -->
+<p align="center">
+  <img src="./cozy-study-original.gif" width="100%" alt="Cozy animated study workspace"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="cozy-study-original.gif" width="100%" alt="Cozy animated study workspace"/>
-\</p>
+<h1 align="center">Hey, I'm Pranavi Mullu! ♡</h1>
 
-\<h1 align="center">Hey, I'm Pranavi Mullu! ♡\</h1>
+<p align="center">
+  <i>Dreaming, learning and creating — one line of code at a time.</i>
+</p>
 
-\<p align="center">   \<i>Dreaming, learning and creating — one line of code at a time.\</i> \</p>
+---
 
 ## 🌷 A Little About Me
 
@@ -20,17 +22,17 @@ A Computer Science student with a curiosity for technology and a love for turnin
 - ✦ Exploring open-source and new technologies
 - ✦ Always learning, creating and growing 🌱
 
-\<p align="center">
-&#x20; ☕ \<b>Code with curiosity. Create with purpose. Grow with passion.\</b> ♡
-\</p>
+<p align="center">
+  ☕ <b>Code with curiosity. Create with purpose. Grow with passion.</b> ♡
+</p>
 
 ---
 
 ## 💻 Tech Stack
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c,html,css,js,react,nodejs,mysql,git,github,vscode](https://skillicons.dev/icons?i=java,python,c,html,css,js,react,nodejs,mysql,git,github,vscode)" />
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,c,html,css,js,react,nodejs,mysql,git,github,vscode" />
+</p>
 
 ---
 
@@ -45,12 +47,12 @@ A Computer Science student with a curiosity for technology and a love for turnin
 
 ## 🤝 Let's Connect
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/mullupranavi](https://github.com/mullupranavi)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/mullupranavi">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<i>Thanks for visiting my little corner of GitHub! ♡\</i>
-\</p>
+<p align="center">
+  <i>Thanks for visiting my little corner of GitHub! ♡</i>
+</p>
